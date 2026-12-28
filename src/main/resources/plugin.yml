@@ -1,0 +1,23 @@
+name: McelentAuth
+version: 1.0.0
+main: ru.mcelent.auth.McelentAuth
+api-version: '1.21'
+author: Mcelent
+description: Authentication plugin for the Mcelent Minecraft server
+commands:
+  reg:
+    description: Register a new account
+    usage: /reg <password> <password>
+  l:
+    description: Log in to your account
+    usage: /l <password>
+  changepassword:
+    description: Change your password
+    usage: /changepassword <old> <new>
+    aliases: [changepass]
+  logout:
+    description: Log out of your account
+permissions:
+  mcelentauth.admin:
+    description: Manage McelentAuth
+    default: op
