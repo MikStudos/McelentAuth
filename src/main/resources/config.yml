@@ -1,0 +1,18 @@
+# McelentAuth settings
+auth-world: auth
+lobby-world: lobby
+auth-spawn:
+  x: 0.5
+  y: 100.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+login-timeout-seconds: 60
+max-password-attempts: 5
+ip-lock-seconds: 300
+min-password-length: 6
+title-refresh-ticks: 40
+messages:
+  join: "&bПривет, добро пожаловать на сервер &dMcelent&b!"
+  register-hint: "&dРегистрация: &f/reg пароль пароль"
+  login-hint: "&dВход: &f/l пароль"
