@@ -1,4 +1,4 @@
-# McelentAuth settings
+# McelentAuth configuration
 auth-world: auth
 lobby-world: lobby
 auth-spawn:
@@ -7,12 +7,39 @@ auth-spawn:
   z: 0.5
   yaw: 0.0
   pitch: 0.0
-login-timeout-seconds: 60
-max-password-attempts: 5
-ip-lock-seconds: 300
-min-password-length: 6
-title-refresh-ticks: 40
+settings:
+  timeout-seconds: 60
+  max-password-attempts: 5
+  ip-ban-seconds: 300
+  title-interval-ticks: 40
+  min-password-length: 6
+  max-password-length: 64
 messages:
   join: "&bПривет, добро пожаловать на сервер &dMcelent&b!"
-  register-hint: "&dРегистрация: &f/reg пароль пароль"
-  login-hint: "&dВход: &f/l пароль"
+  register-title: "&bДобро пожаловать на"
+  register-subtitle: "&dMcelent"
+  login-title: "&bДобро пожаловать на"
+  login-subtitle: "&dMcelent"
+  register-hint-title: "&bРегистрация"
+  register-hint-subtitle: "&fИспользуй: &d/reg пароль пароль"
+  login-hint-title: "&bАвторизация"
+  login-hint-subtitle: "&fИспользуй: &d/l пароль"
+  registered: "&aРегистрация успешна! Добро пожаловать на Mcelent."
+  logged-in: "&aТы успешно вошёл в аккаунт!"
+  already-registered: "&cТы уже зарегистрирован. Используй /l пароль."
+  not-registered: "&cАккаунт не найден. Используй /reg пароль пароль."
+  wrong-password: "&cНеверный пароль. Осталось попыток: &e%left%"
+  password-mismatch: "&cПароли не совпадают. Используй /reg пароль пароль."
+  password-length: "&cПароль должен содержать от %min% до %max% символов."
+  password-changed: "&aПароль успешно изменён."
+  old-password-wrong: "&cСтарый пароль указан неверно."
+  logged-out: "&eТы вышел из аккаунта. Используй /l пароль."
+  timeout: "&cВремя авторизации истекло (60 секунд)."
+  ip-blocked: "&cСлишком много неверных паролей. IP заблокирован на 5 минут."
+  blocked: "&cТвой IP временно заблокирован. Осталось: %seconds% сек."
+  only-player: "&cЭту команду может выполнить только игрок."
+  usage-register: "&eИспользование: /reg <пароль> <пароль>"
+  usage-login: "&eИспользование: /l <пароль>"
+  usage-change: "&eИспользование: /changepassword <старый> <новый>"
+  need-auth: "&cСначала войди в аккаунт."
+  lobby-missing: "&cМир lobby не найден. Обратись к администрации."
